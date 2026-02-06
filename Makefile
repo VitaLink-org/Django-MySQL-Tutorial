@@ -19,11 +19,11 @@ down:
 
 .PHONY: backend
 backend:
-	docker exec -it django-only bash
+	docker exec -it fsoaip-backend bash
 
 .PHONY: db
 db:
-	docker exec -it django-only-mysql bash -c "mysql -u $${MYSQL_USER} -p$${MYSQL_PASSWORD}"
+	docker exec -it fsoaip-mysql bash -c "mysql -u $${MYSQL_USER} -p$${MYSQL_PASSWORD}"
 
 .PHONY: freeze
 freeze:

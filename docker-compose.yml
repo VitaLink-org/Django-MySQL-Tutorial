@@ -1,7 +1,7 @@
 services:
   backend:
     build: .
-    container_name: fsoapi-backend
+    container_name: fsoaip-backend
     ports:
       - "8001:8000"
     volumes:
@@ -12,7 +12,7 @@ services:
       - db
   db:
     image: mysql:8.0.45
-    container_name: fsoapi-mysql
+    container_name: fsoaip-mysql
     environment:
       MYSQL_DATABASE: ${MYSQL_DATABASE}
       MYSQL_USER: ${MYSQL_USER}
